@@ -57,12 +57,12 @@
 <!-- stats:start -->
 **2025-12-28 至 2027-01-01** · GitHub 贡献日历（UTC）
 
-- 2,916 次贡献，活跃 107 天，单日最高 207 次。
+- 2,917 次贡献，活跃 107 天，单日最高 207 次。
 - 截至图中最后一天，连续贡献 2 天，区间内最长 41 天。
-- 2,703 次提交 · 202 个 PR · 3 次评审 · 2 个 Issue。
+- 2,704 次提交 · 202 个 PR · 3 次评审 · 2 个 Issue。
 - [自有公开仓库](https://github.com/yunshenya?tab=repositories) 12 个（不含 Fork），共 6 颗星 · [关注者](https://github.com/yunshenya?tab=followers) 19 人。
 
-按这些仓库的代码字节数统计，Python 47.5% · Rust 41.5% · JavaScript 7.2% · Shell 1.4% · 其他 2.4%。
+按这些仓库的代码字节数统计，Python 47.6% · Rust 41.4% · JavaScript 7.2% · Shell 1.4% · 其他 2.4%。
 <!-- stats:end -->
 
 <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=yunshenya&amp;label=Profile+views&amp;color=306A99&amp;style=flat" alt="主页访问计数"></a>　<sub>Komarev 图片加载次数，可能包含重复访问。</sub>
