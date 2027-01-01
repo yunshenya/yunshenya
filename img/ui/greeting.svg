@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="374" height="50" viewBox="0 0 374 50" role="img" aria-labelledby="title">
+  <title id="title">你好，我是云深。Hi, I’m Yunshen!</title>
+  <style>
+    text { font: 700 21px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #246298 }
+    .latin { font-weight: 600; font-size: 19px; fill: #477197 }
+    .cursor { fill: #e87753 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #8bd9ff } .latin { fill: #abcced } .cursor { fill: #ffad87 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      #mask { animation: type 1.45s steps(16) both }
+      .cursor { animation: move 1.45s steps(16) both, blink 1.2s step-end infinite }
+      .level { transform-origin: 0px 24px; animation: beat 1s ease-in-out infinite alternate }
+      .b { animation-delay: -.75s } .c { animation-delay: -1.2s }
+    }
+    @keyframes type { from { width: 0 } to { width: 148px } }
+    @keyframes move { from { transform: translateX(-148px) } to { transform: translateX(0) } }
+    @keyframes blink { 55% { opacity: 0 } }
+    @keyframes beat { from { transform: scaleY(.35) } to { transform: scaleY(1) } }
+  </style>
+  <defs><clipPath id="reveal"><rect id="mask" x="215" y="0" width="148" height="50"/></clipPath></defs>
+  <g stroke="#ed8761" stroke-width="3.5" stroke-linecap="round">
+    <path class="level" d="M10 21v6 M34 21v6"/>
+    <path class="level b" d="M16 16v16 M28 16v16"/>
+    <path class="level c" d="M22 11v26"/>
+  </g>
+  <text x="51" y="31" textLength="168" lengthAdjust="spacingAndGlyphs">你好，我是云深。</text>
+  <text class="latin" x="216" y="31" textLength="143" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal)">Hi, I’m Yunshen!</text>
+  <rect class="cursor" x="363" y="14" width="2.5" height="20" rx="1"/>
+</svg>

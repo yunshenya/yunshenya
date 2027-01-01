@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 396 186" width="396" height="186" role="img" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<title>语言占比 · 不含 Fork</title>
+<defs>
+  <linearGradient id="night" x2="100%" y2="100%">
+    <stop stop-color="#122644"/><stop offset=".65" stop-color="#172f57"/><stop offset="1" stop-color="#243564"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="394" height="180" rx="17" fill="url(#night)" stroke="#334e79"/>
+<text x="21" y="33" text-anchor="start" fill="#b8d9f8" font-size="15" font-weight="600">代码语言</text><text x="375" y="33" text-anchor="end" fill="#adcaec" font-size="12" font-weight="500">12 个自有公开仓库</text>
+<defs><clipPath id="pill"><rect x="21" y="51" width="354" height="15" rx="7.5"/></clipPath></defs>
+<rect x="21.00" y="51" width="168.25" height="15" fill="#78d2ff" clip-path="url(#pill)"/><circle cx="27" cy="94" r="5" fill="#78d2ff"/><text x="40" y="99" text-anchor="start" fill="#f4f7ff" font-size="14" font-weight="600">Python</text><text x="187" y="99" text-anchor="end" fill="#78d2ff" font-size="14" font-weight="600">47.5%</text>
+<rect x="189.25" y="51" width="146.74" height="15" fill="#ffad88" clip-path="url(#pill)"/><circle cx="214" cy="94" r="5" fill="#ffad88"/><text x="227" y="99" text-anchor="start" fill="#f4f7ff" font-size="14" font-weight="600">Rust</text><text x="374" y="99" text-anchor="end" fill="#ffad88" font-size="14" font-weight="600">41.5%</text>
+<rect x="335.99" y="51" width="25.64" height="15" fill="#ffe080" clip-path="url(#pill)"/><circle cx="27" cy="124" r="5" fill="#ffe080"/><text x="40" y="129" text-anchor="start" fill="#f4f7ff" font-size="14" font-weight="600">JavaScript</text><text x="187" y="129" text-anchor="end" fill="#ffe080" font-size="14" font-weight="600">7.2%</text>
+<rect x="361.63" y="51" width="4.97" height="15" fill="#8ae4cd" clip-path="url(#pill)"/><circle cx="214" cy="124" r="5" fill="#8ae4cd"/><text x="227" y="129" text-anchor="start" fill="#f4f7ff" font-size="14" font-weight="600">Shell</text><text x="374" y="129" text-anchor="end" fill="#8ae4cd" font-size="14" font-weight="600">1.4%</text>
+<rect x="366.60" y="51" width="8.40" height="15" fill="#bcafff" clip-path="url(#pill)"/><circle cx="27" cy="154" r="5" fill="#bcafff"/><text x="40" y="159" text-anchor="start" fill="#f4f7ff" font-size="14" font-weight="600">其他</text><text x="187" y="159" text-anchor="end" fill="#bcafff" font-size="14" font-weight="600">2.4%</text><text x="374" y="159" text-anchor="end" fill="#adcaec" font-size="12" font-weight="500">按代码字节数统计</text>
+</svg>
