@@ -6,7 +6,7 @@
   </linearGradient>
 </defs>
 <rect x="1" y="1" width="794" height="181" rx="17" fill="url(#night)" stroke="#334e79"/>
-<text x="27" y="33" text-anchor="start" fill="#d8e8ff" font-size="17" font-weight="600">贪吃猫　/　贡献日历</text><text x="769" y="32" text-anchor="end" fill="#b3cfed" font-size="15" font-weight="500">2025.12.28   —   2027.01.01</text>
+<text x="27" y="33" text-anchor="start" fill="#d8e8ff" font-size="17" font-weight="600">贪吃猫　/　贡献日历</text><text x="769" y="32" text-anchor="end" fill="#b3cfed" font-size="15" font-weight="500">2025.12.28   —   2027.01.02</text>
 <rect x="28.5" y="52.5" fill="#284467" width="11" height="11" rx="2.7"/>
 <rect x="28.5" y="66.5" fill="#284467" width="11" height="11" rx="2.7"/>
 <rect x="28.5" y="80.5" fill="#284467" width="11" height="11" rx="2.7"/>
@@ -377,4 +377,5 @@
 <rect x="756.5" y="94.5" fill="#284467" width="11" height="11" rx="2.7"/>
 <rect x="756.5" y="108.5" fill="#5690cc" width="11" height="11" rx="2.7"/>
 <rect x="756.5" y="122.5" fill="#5690cc" width="11" height="11" rx="2.7"/>
+<rect x="756.5" y="136.5" fill="#5690cc" width="11" height="11" rx="2.7"/>
 </svg>
